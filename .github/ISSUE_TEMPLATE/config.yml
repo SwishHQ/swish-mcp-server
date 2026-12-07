@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with an order, a payment or your Swish account
+    url: https://github.com/SwishHQ/swish-mcp-server#help-and-feedback
+    about: Contact Swish support at support@justswish.in or use Help in the Swish app. Don't share order or account details in a public issue.
+  - name: Report a security vulnerability
+    url: https://github.com/SwishHQ/swish-mcp-server/security/policy
+    about: Report vulnerabilities privately, or email support@justswish.in. Don't open a public issue.
